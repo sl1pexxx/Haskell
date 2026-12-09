@@ -25,7 +25,7 @@ f6 points = minimum [dist p1 p2 | p1:xs <- tails points, p2 <- xs]
 
 f21 :: [Int] -> Int
 f21 [] = 1
-f21 xs = head [x | x <- [1..], x `notElem` xs]
+f21 xs = head [x | x <- [0..], x `notElem` xs]
 
 
 f22 ::  Ord a => [a] -> [a] -> [a]
@@ -43,6 +43,6 @@ f24 xs = check xs
   where
     half = (length xs) `div` 2
     check [] = Nothing
-    check (x:xs)
+    check (x:ys)
       | f23 x xs > half = Just x
-      | otherwise = check xs
+      | otherwise = check ys
