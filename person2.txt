@@ -1,3 +1,0 @@
-name = "Bob"
-age = 22
-weight = 66.0
