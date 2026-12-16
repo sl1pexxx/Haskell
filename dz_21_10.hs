@@ -24,7 +24,6 @@ f6 points = minimum [dist p1 p2 | p1:xs <- tails points, p2 <- xs]
 -------------2-------------
 
 f21 :: [Int] -> Int
-f21 [] = 1
 f21 xs = head [x | x <- [0..], x `notElem` xs]
 
 
