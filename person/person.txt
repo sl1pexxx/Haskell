@@ -1,0 +1,1 @@
+Person {name = "Vasya", age = 52, weight = 200.0}
